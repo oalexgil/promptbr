@@ -40,3 +40,7 @@ Validar recebimento na propriedade GA4 por página, evento e período. No Beehii
 ### Distribuição orgânica — guia editorial
 
 Publicado guia-mockup-capa-de-livro.html, com exemplo próprio, entrada pelo blog e pelo artigo de design. A inscrição direta pelo guia acrescenta utm_content=guia-capa à campanha ai-fidelity. Quem chega pelo guia e depois navega pela oferta usa a campanha geral. Confirmar o conteúdo atribuído em relatório privado antes de avaliar resultado. Priorizar distribuição gratuita e manutenção do conteúdo existente.
+
+## 04/12/2026 — Distribuição pela página inicial
+
+O destaque do pack na home também leva ao guia de capas. O caminho guia → amostra do pack → newsletter mantém a origem guia-capa. Somente esse valor editorial conhecido é encaminhado. Comparar cadastros confirmados no relatório privado antes de avaliar demanda.

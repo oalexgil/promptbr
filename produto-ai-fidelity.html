@@ -93,6 +93,8 @@ if(checkout){
   const a=document.getElementById('fidelityBuy');
   a.href=checkout; a.target='_blank'; a.rel='noopener'; a.textContent='Comprar por R$29 →';
   document.getElementById('fidelityCheckoutNote').textContent='Checkout seguro para o produto digital.';
+} else if (window.location && new URLSearchParams(window.location.search).get('origem') === 'guia-capa') {
+  document.getElementById('fidelityBuy').href = 'newsletter.html?interesse=ai-fidelity&origem=guia-capa';
 }
 </script>
 </body></html>

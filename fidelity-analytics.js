@@ -44,7 +44,7 @@
     if (event.key === key || event.key === null) apply(preference().analytics === true);
   });
   cta.addEventListener('click', () => {
-    if (choice.checked && cta.getAttribute('href') === 'newsletter.html?interesse=ai-fidelity') {
+    if (choice.checked && ['newsletter.html?interesse=ai-fidelity', 'newsletter.html?interesse=ai-fidelity&origem=guia-capa'].includes(cta.getAttribute('href'))) {
       tag('event', 'fidelity_signup_click', {send_to: measurementId});
     }
   });
