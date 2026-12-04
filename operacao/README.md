@@ -47,4 +47,4 @@ O destaque do pack na home também leva ao guia de capas. O caminho guia → amo
 
 ### Homologação do checkout em sandbox
 
-Em 04/12/2026, a página hospedada pela Stripe exibiu o pack e a indicação Sandbox. Uma compra com cartão de teste e dados fictícios chegou à confirmação de pagamento. A tela de confirmação não exibiu link de entrega. A entrega privada e o reembolso simulado seguem pendentes. Manter a oferta pública na amostra gratuita e excluir a simulação dos indicadores comerciais.
+Em 04/12/2026, a página hospedada pela Stripe exibiu o pack e a indicação Sandbox. Uma compra com cartão de teste e dados fictícios chegou à confirmação de pagamento. A tela de confirmação não exibiu link de entrega. O proprietário confirmou ter efetuado o reembolso no painel de teste. Falta verificar se o comprador consegue receber e abrir o ZIP final por acesso privado. Manter a oferta pública na amostra gratuita e excluir a simulação dos indicadores comerciais.
