@@ -44,3 +44,7 @@ Publicado guia-mockup-capa-de-livro.html, com exemplo próprio, entrada pelo blo
 ## 04/12/2026 — Distribuição pela página inicial
 
 O destaque do pack na home também leva ao guia de capas. O caminho guia → amostra do pack → newsletter mantém a origem guia-capa. Somente esse valor editorial conhecido é encaminhado. Comparar cadastros confirmados no relatório privado antes de avaliar demanda.
+
+### Homologação do checkout em sandbox
+
+Em 04/12/2026, a página hospedada pela Stripe exibiu o pack e a indicação Sandbox. Uma compra com cartão de teste e dados fictícios chegou à confirmação de pagamento. A tela de confirmação não exibiu link de entrega. A entrega privada e o reembolso simulado seguem pendentes. Manter a oferta pública na amostra gratuita e excluir a simulação dos indicadores comerciais.
