@@ -48,3 +48,7 @@ O destaque do pack na home também leva ao guia de capas. O caminho guia → amo
 ### Homologação do checkout em sandbox
 
 Em 04/12/2026, a página hospedada pela Stripe exibiu o pack e a indicação Sandbox. Uma compra com cartão de teste e dados fictícios chegou à confirmação de pagamento. A tela de confirmação não exibiu link de entrega. O proprietário confirmou ter efetuado o reembolso no painel de teste. Falta verificar se o comprador consegue receber e abrir o ZIP final por acesso privado. Manter a oferta pública na amostra gratuita e excluir a simulação dos indicadores comerciais.
+
+## 05/12/2026 — Do briefing à prova de capa
+
+O guia de engenharia de prompt passa a encaminhar o leitor da seção sobre briefing para as três provas do guia de mockup existente. O caminho público da amostra ao formulário Beehiiv respondeu, e os quatro testes de consentimento e funil passaram sobre os arquivos publicados. A campanha e a origem editorial chegam ao endereço do formulário. Confirmar inscrição atribuída ainda depende de relatório agregado do Beehiiv. Sem totais comparáveis de visitas consentidas e cadastros confirmados, manter a amostra gratuita. A entrega privada após pagamento continua pendente.
