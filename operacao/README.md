@@ -52,3 +52,7 @@ Em 04/12/2026, a página hospedada pela Stripe exibiu o pack e a indicação San
 ## 05/12/2026 — Do briefing à prova de capa
 
 O guia de engenharia de prompt passa a encaminhar o leitor da seção sobre briefing para as três provas do guia de mockup existente. O caminho público da amostra ao formulário Beehiiv respondeu, e os quatro testes de consentimento e funil passaram sobre os arquivos publicados. A campanha e a origem editorial chegam ao endereço do formulário. Confirmar inscrição atribuída ainda depende de relatório agregado do Beehiiv. Sem totais comparáveis de visitas consentidas e cadastros confirmados, manter a amostra gratuita. A entrega privada após pagamento continua pendente.
+
+## 12/12/2026 — Exemplo acessível dentro da revisão gratuita
+
+A revisão de capa pedia para comparar arquivos que um visitante novo poderia ainda não ter. Inserido no checklist um link para as três provas existentes de *Maré de dentro*, com um exercício de conferência dos acentos. Os quatro testes passaram na versão publicada e na proposta. Na rota guia → amostra → newsletter, o link direto e o formulário incorporado receberam a mesma campanha e origem. O formulário de destino exibiu o campo de e-mail. A contagem de inscrições atribuídas e a avaliação do limiar de visitantes seguem dependentes dos relatórios privados dos provedores. Manter distribuição orgânica da amostra e a entrega paga em validação.
