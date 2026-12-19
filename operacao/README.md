@@ -56,3 +56,7 @@ O guia de engenharia de prompt passa a encaminhar o leitor da seção sobre brie
 ## 12/12/2026 — Exemplo acessível dentro da revisão gratuita
 
 A revisão de capa pedia para comparar arquivos que um visitante novo poderia ainda não ter. Inserido no checklist um link para as três provas existentes de *Maré de dentro*, com um exercício de conferência dos acentos. Os quatro testes passaram na versão publicada e na proposta. Na rota guia → amostra → newsletter, o link direto e o formulário incorporado receberam a mesma campanha e origem. O formulário de destino exibiu o campo de e-mail. A contagem de inscrições atribuídas e a avaliação do limiar de visitantes seguem dependentes dos relatórios privados dos provedores. Manter distribuição orgânica da amostra e a entrega paga em validação.
+
+## 19/12/2026 — Navegação entre as provas e o checklist
+
+O guia agora aponta para o checklist dentro da amostra e o link de volta aponta para as três provas. Antes, ambos abriam o início da página. Validamos os destinos HTML, os quatro testes existentes e o caminho até o campo de e-mail do Beehiiv. A navegação pela amostra preserva campanha e origem no formulário e no link direto. A medição de demanda continua dependente dos totais privados de visitas consentidas e cadastros confirmados. A entrega privada após a compra de teste também aguarda comprovação.
